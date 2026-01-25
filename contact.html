@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Team | Ray Engineering</title>
+  <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/ray.jpeg">
+</head>
+
+<body>
+<section class="hero contact-hero">
+  <div class="contact-overlay"></div>
+
+  <div class="contact-hero-content">
+    <h1>Contact Us</h1>
+  </div>
+</section>
+
+
+<section class="section grid-2">
+
+<div class="card office-card">
+  <img
+    src="https://images.jdmagicbox.com/comp/mumbai/q9/022pxx22.xx22.190917220901.f9q9/catalogue/ray-engineering-pvt-ltd-powai-mumbai-residential-construction-contractors-r9zvB4gjsv.jpg"
+    alt="Ray Engineering Office"
+  />
+
+  <h2>Registered Office</h2>
+  <p>Powai, Mumbai</p>
+  <p>Email: rel@rayindia.com</p>
+</div>
+
+
+<div class="card">
+  <h2>Send Message</h2>
+
+  <form id="contactForm" class="contact-form">
+
+    <input type="text" placeholder="Name" required>
+
+    <input type="email" placeholder="Email" required>
+
+    <textarea placeholder="Message" required></textarea>
+
+    <button type="submit" class="submit-btn">submit</button>
+
+  </form>
+</div>
+
+<script>
+  const form = document.getElementById("contactForm");
+  const statusText = document.getElementById("formStatus");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    statusText.style.color = "#22c55e";
+    statusText.innerText = "Message sent successfully! We'll contact you soon.";
+
+    form.reset();
+  });
+</script>
+
+
+</section>
+<footer class="site-footer">
+
+  <div class="footer-container">
+
+    <!-- Company -->
+    <div class="footer-col">
+      <h3>Ray Engineering Pvt Ltd</h3>
+      <p>
+        A premier civil construction and infrastructure company delivering
+        large-scale engineering excellence across India since 2006.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col footer-links">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Leadership</a>
+      <a href="clients.html">Clients</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col footer-links">
+      <h3>Our Services</h3>
+      <a href="#">Industrial Construction</a>
+      <a href="#">Infrastructure Projects</a>
+      <a href="#">Commercial Buildings</a>
+      <a href="#">Structural Steel</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>
+        Powai, Mumbai<br />
+        Maharashtra, India
+      </p>
+      <p>
+        Email: rel@rayindia.com<br />
+        Phone: +91 22 2577 5776
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Ray Engineering Private Limited. All Rights Reserved.
+  </div>
+
+</footer>

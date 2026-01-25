@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ray Engineering Pvt Ltd</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/ray.jpeg">
+</head>
+
+
+<body>
+
+<header class="header">
+  <div class="navbar">
+<div class="logo">
+  <img src="images/logo.jpeg" alt="Ray Engineering Logo" />
+  <span>Ray <strong>Engineering</strong></span>
+</div>
+
+    <div class="nav-links">
+  <a class="active" href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Service</a>
+  <a href="team.html">Team</a>
+  <a href="clients.html">Clients</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+
+<a href="contact.html" class="quote-btn glow-btn">Get A Quote</a>
+  </div>
+</header>
+
+<section class="hero hero-image">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Building India’s Infrastructure</h1>
+    <p>Engineering Excellence Since 2006</p>
+  </div>
+</section>
+
+<section class="section about-section">
+
+  <!-- IMAGE -->
+  <div class="about-image">
+    <img
+      src="https://img.freepik.com/free-photo/beautiful-view-construction-site-city-sunset_181624-9347.jpg?semt=ais_hybrid&w=740&q=80"
+      alt="Construction site"
+    />
+  </div>
+
+  <!-- TEXT -->
+  <div class="about-content">
+
+    <h2>Who We Are</h2>
+    <p>
+      Ray Engineering Private Limited is a leading civil construction and
+      infrastructure company headquartered in Mumbai.
+    </p>
+
+    <p>
+      With decades of promoter experience, REPL delivers complex infrastructure
+      projects across India with a focus on safety, quality, and timely
+      execution.
+    </p>
+  </div>
+  <section class="section services-preview">
+  <h2 class="section-title">Our Core Services</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <h3>Industrial Construction</h3>
+      <p>Factories, chimneys, warehouses & plants.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Infrastructure Projects</h3>
+      <p>Roads, bridges, airports & utilities.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Commercial Buildings</h3>
+      <p>Corporate offices, malls & campuses.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Structural Steel</h3>
+      <p>Fabrication & heavy erection works.</p>
+    </div>
+
+  </div>
+</section>
+<section class="section why-us">
+  <h2 class="section-title">Why Choose Ray Engineering?</h2>
+
+  <div class="why-grid">
+
+    <div class="why-box">
+      <h3>20+ Years Experience</h3>
+      <p>Delivering large scale infrastructure across India.</p>
+    </div>
+
+    <div class="why-box">
+      <h3>Safety First</h3>
+      <p>Strict compliance & zero compromise on quality.</p>
+    </div>
+
+    <div class="why-box">
+      <h3>On-Time Delivery</h3>
+      <p>Proven execution track record.</p>
+    </div>
+
+  </div>
+</section>
+
+</section>
+<section class="stats">
+  <div class="stat">
+    <h3 class="counter" data-target="300">0</h3>
+    <p>Experts</p>
+  </div>
+
+  <div class="stat">
+    <h3 class="counter" data-target="93">0</h3>
+    <p>Clients</p>
+  </div>
+
+  <div class="stat">
+    <h3 class="counter" data-target="69">0</h3>
+    <p>Projects</p>
+  </div>
+
+  <div class="stat">
+    <h3 class="counter" data-target="24">0</h3>
+    <p>Ongoing</p>
+  </div>
+</section>
+
+<!-- 👇 SCRIPT MUST COME AFTER -->
+
+<script>
+  const counters = document.querySelectorAll(".counter");
+  let started = false;
+
+  const runCounters = () => {
+    counters.forEach(counter => {
+      const target = +counter.dataset.target;
+      let current = 0;
+
+      const increment = target / 80;
+
+      const updateCounter = () => {
+        current += increment;
+
+        if (current < target) {
+          counter.innerText = Math.ceil(current);
+          requestAnimationFrame(updateCounter);
+        } else {
+          counter.innerText = target;
+        }
+      };
+
+      updateCounter();
+    });
+  };
+
+  const observer = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting && !started) {
+      started = true;
+      runCounters();
+    }
+  }, { threshold: 0.5 });
+
+  observer.observe(document.querySelector(".stats"));
+</script>
+
+<button id="scrollTopBtn">↑</button>
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+      scrollBtn.style.display = "block";
+    } else {
+      scrollBtn.style.display = "none";
+    }
+  });
+
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+<section class="cta-strip">
+  <h2>Ready to Build With Us?</h2>
+  <p>Talk to our engineering team today.</p>
+  <a href="contact.html" class="cta-btn">Contact Us</a>
+</section>
+
+</html>
+<footer class="site-footer">
+
+  <div class="footer-container">
+
+    <!-- Company -->
+    <div class="footer-col">
+      <h3>Ray Engineering Pvt Ltd</h3>
+      <p>
+        A premier civil construction and infrastructure company delivering
+        large-scale engineering excellence across India since 2006.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col footer-links">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Leadership</a>
+      <a href="clients.html">Clients</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col footer-links">
+      <h3>Our Services</h3>
+      <a href="#">Industrial Construction</a>
+      <a href="#">Infrastructure Projects</a>
+      <a href="#">Commercial Buildings</a>
+      <a href="#">Structural Steel</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>
+        Powai, Mumbai<br />
+        Maharashtra, India
+      </p>
+      <p>
+        Email: rel@rayindia.com<br />
+        Phone: +91 22 2577 5776
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Ray Engineering Private Limited. All Rights Reserved.
+  </div>
+
+</footer>
