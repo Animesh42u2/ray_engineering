@@ -1057,3 +1057,426 @@ html {
   object-fit: contain;
   display: block;
 }
+/* ================= MOBILE NAVBAR ================= */
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    background: var(--blue-dark);
+    margin-top: 16px;
+    padding: 16px 0;
+  }
+
+  .nav-links a {
+    padding: 14px 0;
+    text-align: center;
+    display: block;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .quote-btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+@media (max-width: 1024px) {
+  .clients-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .clients-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .client-card {
+    padding: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .page-hero {
+    padding: 100px 20px;
+  }
+
+  .page-hero h1 {
+    font-size: 28px;
+  }
+
+  .page-hero p {
+    font-size: 14px;
+  }
+}
+.site-footer {
+  background: #0f172a;
+  color: #cbd5f5;
+  padding-top: 70px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 0 6%;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 14px;
+}
+
+.footer-links a {
+  display: block;
+  color: #cbd5f5;
+  margin-bottom: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 900px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .section {
+    padding: 60px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .office-card img {
+    height: 200px;
+  }
+}
+/* ================= CLIENTS PAGE RESPONSIVE ================= */
+
+/* HERO */
+.page-hero {
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-size: 48px;
+}
+
+.page-hero p {
+  font-size: 18px;
+}
+
+/* CLIENT GRID */
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 28px;
+  align-items: center;
+}
+
+.client-card {
+  background: #fff;
+  padding: 26px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.client-card img {
+  max-width: 100%;
+  max-height: 90px;
+  object-fit: contain;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+  /* Navbar */
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    background: var(--blue-dark, #0c1d2d);
+    margin-top: 14px;
+    padding: 16px 0;
+  }
+
+  .nav-links a {
+    padding: 14px 0;
+    text-align: center;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .quote-btn {
+    display: none;
+  }
+
+  /* Hero */
+  .page-hero h1 {
+    font-size: 32px;
+  }
+
+  .page-hero p {
+    font-size: 14px;
+  }
+}
+
+/* ================= SMALL PHONES ================= */
+
+@media (max-width: 520px) {
+
+  .clients-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .client-card {
+    padding: 18px;
+  }
+
+  .client-card img {
+    max-height: 70px;
+  }
+}
+/* ================= SERVICES PAGE RESPONSIVE ================= */
+
+/* HERO */
+.services-hero {
+  min-height: 55vh;
+}
+
+.services-hero-content h1 {
+  font-size: 56px;
+}
+
+/* SERVICE BOX GRID */
+.services-grid-advanced {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 36px;
+}
+
+/* SERVICE BOX */
+.service-box {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.service-box img {
+  width: 180px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+
+  .services-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .services-grid-advanced {
+    grid-template-columns: 1fr;
+  }
+
+  .service-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-box img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+  .services-hero {
+    min-height: 40vh;
+  }
+
+  .services-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+  }
+
+  .service-box {
+    padding: 18px;
+  }
+
+  .service-box img {
+    height: 180px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= TEAM PAGE RESPONSIVE ================= */
+
+/* HERO */
+.team-hero {
+  min-height: 55vh;
+}
+
+.team-hero-content h1 {
+  font-size: 56px;
+}
+
+/* LEADERSHIP GRID */
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 50px;
+}
+
+/* LEADER CARD */
+.leader-card {
+  display: flex;
+  gap: 26px;
+  align-items: flex-start;
+}
+
+.leader-card img {
+  width: 160px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+
+  .team-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leader-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .leader-card img {
+    width: 140px;
+    height: 170px;
+    margin: 0 auto;
+  }
+
+  .leader-card ul {
+    list-style-position: inside;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+  .team-hero {
+    min-height: 40vh;
+  }
+
+  .team-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .leader-card {
+    padding: 18px;
+  }
+
+  .leader-card img {
+    width: 120px;
+    height: 150px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

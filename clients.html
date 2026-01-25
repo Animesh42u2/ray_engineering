@@ -31,6 +31,9 @@
       <a href="contact.html">Contact</a>
     </div>
 
+    <!-- Mobile Toggle -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+
     <a href="contact.html" class="quote-btn glow-btn">Get A Quote</a>
 
   </div>
@@ -42,6 +45,7 @@
   <h1>Our Clients</h1>
   <p>Trusted by India’s Leading Infrastructure Partners</p>
 </section>
+
 
 <!-- ================= CLIENTS GRID ================= -->
 
@@ -82,7 +86,6 @@
   </div>
 
 </section>
-
 
 <!-- ================= CTA ================= -->
 
@@ -137,6 +140,19 @@
   </div>
 
 </footer>
+
+<!-- ================= JS ================= -->
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const navLinks = document.querySelector(".nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    toggle.textContent =
+      navLinks.classList.contains("active") ? "✕" : "☰";
+  });
+</script>
 
 </body>
 </html>

@@ -1,14 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>About | Ray Engineering</title>
-<link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/png" href="images/ray.jpeg">
+  <meta charset="UTF-8" />
 
+  <title>About | Ray Engineering</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/ray.jpeg">
 </head>
+
 <body>
 
-<header class="header">… SAME NAVBAR …</header>
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+  <div class="navbar">
+
+    <div class="logo">
+      <img src="images/logo.jpeg" alt="Ray Engineering Logo" />
+      <span>Ray <strong>Engineering</strong></span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="clients.html">Clients</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">☰</div>
+
+    <a href="contact.html" class="quote-btn glow-btn">Get A Quote</a>
+
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
 
 <section class="hero about-hero">
   <div class="about-overlay"></div>
@@ -18,29 +49,35 @@
   </div>
 </section>
 
+<!-- ================= OVERVIEW ================= -->
 
 <section class="section grid-2">
 
-<div>
-<h2>Company Overview</h2>
-<p>
-REPL is a premier infrastructure company with decades of promoter experience.
-</p>
+  <div>
+    <h2>Company Overview</h2>
+    <p>
+      REPL is a premier infrastructure company with decades of promoter
+      experience delivering landmark EPC and civil projects across India.
+    </p>
 
-<h2>Mission</h2>
-<p>
-Deliver superior engineering with safety and quality.
-</p>
-</div>
+    <h2>Mission</h2>
+    <p>
+      Deliver superior engineering with uncompromising safety, innovation,
+      sustainability, and quality.
+    </p>
+  </div>
 
-<div class="card">
-<h2>Corporate Info</h2>
-<p>Founded: 2006</p>
-<p>HQ: Powai, Mumbai</p>
-<p>Industry: Infrastructure</p>
-</div>
+  <div class="card">
+    <h2>Corporate Info</h2>
+    <p><strong>Founded:</strong> 2006</p>
+    <p><strong>HQ:</strong> Powai, Mumbai</p>
+    <p><strong>Industry:</strong> Infrastructure & EPC</p>
+  </div>
 
 </section>
+
+<!-- ================= VALUES ================= -->
+
 <section class="section values-section">
 
   <h2 class="section-title">Our Vision & Values</h2>
@@ -58,8 +95,8 @@ Deliver superior engineering with safety and quality.
     <div class="why-box">
       <h3>Safety First</h3>
       <p>
-        Zero-harm culture across all sites with strict quality
-        and compliance standards.
+        Zero-harm culture across all sites with strict quality and compliance
+        standards.
       </p>
     </div>
 
@@ -73,6 +110,9 @@ Deliver superior engineering with safety and quality.
   </div>
 
 </section>
+
+<!-- ================= TIMELINE ================= -->
+
 <section class="section timeline-section">
 
   <h2 class="section-title">Our Journey</h2>
@@ -103,13 +143,12 @@ Deliver superior engineering with safety and quality.
 
 </section>
 
+<!-- ================= FOOTER ================= -->
 
-</html>
 <footer class="site-footer">
 
   <div class="footer-container">
 
-    <!-- Company -->
     <div class="footer-col">
       <h3>Ray Engineering Pvt Ltd</h3>
       <p>
@@ -118,18 +157,16 @@ Deliver superior engineering with safety and quality.
       </p>
     </div>
 
-    <!-- Links -->
     <div class="footer-col footer-links">
       <h3>Quick Links</h3>
       <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="team.html">Leadership</a>
       <a href="clients.html">Clients</a>
       <a href="contact.html">Contact</a>
     </div>
 
-    <!-- Services -->
     <div class="footer-col footer-links">
       <h3>Our Services</h3>
       <a href="#">Industrial Construction</a>
@@ -138,17 +175,11 @@ Deliver superior engineering with safety and quality.
       <a href="#">Structural Steel</a>
     </div>
 
-    <!-- Contact -->
     <div class="footer-col">
       <h3>Contact</h3>
-      <p>
-        Powai, Mumbai<br />
-        Maharashtra, India
-      </p>
-      <p>
-        Email: rel@rayindia.com<br />
-        Phone: +91 22 2577 5776
-      </p>
+      <p>Powai, Mumbai</p>
+      <p>Email: rel@rayindia.com</p>
+      <p>Phone: +91 22 2577 5776</p>
     </div>
 
   </div>
@@ -158,3 +189,19 @@ Deliver superior engineering with safety and quality.
   </div>
 
 </footer>
+
+<!-- ================= JS ================= -->
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const navLinks = document.querySelector(".nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    toggle.textContent =
+      navLinks.classList.contains("active") ? "✕" : "☰";
+  });
+</script>
+
+</body>
+</html>
